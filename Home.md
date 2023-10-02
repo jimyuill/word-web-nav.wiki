@@ -1,4 +1,4 @@
-# The word-web-nav wiki
+# word-web-nav wiki
 
 **Update on 10/2/23:**  I've been using using WordWebNav (WWN) for my personal web-site, for 2 years.
 
